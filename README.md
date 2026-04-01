@@ -6,7 +6,11 @@
 
 NeuroVault is a decentralized platform where BCI/neural data owners can **store**, **control**, and **selectively share** their brain data — while researchers run computations on **fully encrypted** neural data without ever seeing the raw data.
 
-Built for **[PL Genesis: Frontiers of Collaboration Hackathon](https://pl-genesis-frontiers-of-collaboration-hackathon.devspot.app/)** | **Track: Fresh Code**
+**[Live Demo](https://neurovault-new.netlify.app/)** | Built for **[PL Genesis: Frontiers of Collaboration Hackathon](https://pl-genesis-frontiers-of-collaboration-hackathon.devspot.app/)** | **Track: Fresh Code**
+
+---
+
+![NeuroVault Screenshot](photo/screenshot.png)
 
 ---
 
@@ -137,7 +141,15 @@ Encryption keys managed by Lit's decentralized node network — no single entity
 
 ## Getting Started
 
-### Prerequisites
+### Live Demo
+
+**https://neurovault-new.netlify.app/**
+
+No installation needed — try it directly in your browser.
+
+### Local Development
+
+#### Prerequisites
 - Node.js 20+
 - npm 9+
 - MetaMask browser extension (optional — demo mode available)
